@@ -27,7 +27,7 @@ app.use('/api/public/enquiry', rateLimit({ windowMs: 15 * 60 * 1000, max: 15 }))
 
 app.use(express.json({ limit: '5mb' })); // Allows base64 student selection photos
 
-app.get('/api/health', (req, res) => res.json({ ok: true }));
+app.get('/', (req, res) => res.json({ ok: true }));
 
 app.use('/api/public', require('./routes/public'));
 app.use('/api/auth', require('./routes/auth'));

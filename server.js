@@ -6,7 +6,7 @@ const connectDB = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
 const { initWhatsAppOnBoot } = require('./utils/whatsappBot');
 const { scheduleReminderCron } = require('./jobs/dailyReminder');
-const helmet = require('helmet');
+
 const rateLimit = require('express-rate-limit');
 
 const app = express();

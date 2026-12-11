@@ -5,7 +5,7 @@ const { daysLeft, todayISTString } = require('../utils/dates');
 const { sendWhatsAppMessage, getWhatsAppStatus } = require('../utils/whatsappBot');
 const { formatReminderMessage } = require('../utils/messageTemplates');
 
-const DEFAULT_REMINDER_TIME_IST = '11:52';
+const DEFAULT_REMINDER_TIME_IST = '13:12';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 let isRunning = false;
